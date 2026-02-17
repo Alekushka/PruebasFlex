@@ -1,0 +1,108 @@
+/* Reset CSS */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding:0;
+}
+
+img {
+    width: 100%;
+    max-width: 100%;
+}
+
+h1, h2, h3, h4, h5, h6, p, a, li {
+    font-family: sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit
+}
+
+/* / Reset CSS */
+
+* {
+    font-family: Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.btn {
+    background-color: black;
+    color: white;
+    padding: 16px 32px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nivel-medio {
+    padding: 48px 0;
+    background-color: #FBFBFB;
+}
+
+.nivel-medio-content-base {
+    padding: 16px;
+    gap:48px;
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    flex-flow: column nowrap;
+}
+
+.nivel-medio-content {
+    display:flex;
+    flex-flow: column nowrap;
+    padding: 16px;
+    gap: 16px;
+    align-items: start;
+}
+
+.nivel-medio-content-texto {
+    display: flex;
+    flex-flow: row nowrap;
+    padding: 16px 0;
+    gap: 16px;
+}
+
+.nivel-medio-content-texto p, .nivel-medio-content-texto .btn {
+    flex: 1 1 300px;
+}
+
+.nivel-medio-content-cards {
+    display: flex;
+    flex-flow: column nowrap;
+    padding: 32px;
+    background-color: #f0f0f0;
+    gap: 16px;
+}
+
+.nivel-medio-iconos {
+    max-width: 24px;
+    display: flex;
+}
+
+.nivel-medio-content-subtitulo {
+    display: flex; 
+    justify-content: space-between;
+}
+
+.nivel-medio-content1 {
+    display:flex;
+    flex-flow: column nowrap;
+    padding: 16px;
+    gap: 16px;
+}
+
+.nivel-medio-content-texto1 {
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nivel-medio-content-texto2 {
+    display: flex;
+    flex-flow: row nowrap;
+    padding: 16px 0;
+    gap: 16px;
+}
